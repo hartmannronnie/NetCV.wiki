@@ -14,6 +14,18 @@ To start developing locally, you can clone this repository using the following u
 https://github.com/hartmannronnie/NetCV.git
 ```
 
+## ImageKit
+This project uses ImageKit as an external image storage. For the image uploads to work, you need a free ImageKit account and update the `appsettings.Development.json`.
+
+```json
+"ImageKit": {
+  "BaseUrl": "https://ik.imagekit.io/YOUR_IMAGEKIT_ID",
+  "PrivateKey": "YOUR_PRIVATE_KEY"
+}
+```
+
+**Note:** Never publish your actual private key in the configuration file. For production environments, configure these values using environment variables.
+
 ## Docker Container
 Afterwards you need to setup the database. Use this command to create a docker container with the mariadb database:
 
