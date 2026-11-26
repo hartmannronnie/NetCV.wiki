@@ -26,6 +26,8 @@ This project uses ImageKit as an external image storage. For the image uploads t
 
 **Note:** Never publish your actual private key in the configuration file. For production environments, configure these values using environment variables.
 
+You can find your private key here: https://imagekit.io/dashboard/developer/api-keys
+
 ## Docker Container
 Afterwards you need to setup the database. Use this command to create a docker container with the mariadb database:
 
